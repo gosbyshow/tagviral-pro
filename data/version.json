@@ -1,15 +1,15 @@
 {
-  "version": "2026.11.16-c2",
-  "lastUpdate": "2026-11-16",
-  "nextUpdate": "2026-12-01",
-  "cycle": 2,
+  "version": "2026.12.02-c3",
+  "lastUpdate": "2026-12-02",
+  "nextUpdate": "2026-12-17",
+  "cycle": 3,
   "stats": {
     "categories": 15,
     "tags": 204,
-    "seasonalTags": 0,
+    "seasonalTags": 10,
     "trends": 12,
     "formulas": 15,
     "tips": 10
   },
-  "seasonal": "Aucun événement saisonnier en cours"
+  "seasonal": "🛍️ Black Friday · 🎄 Noël"
 }

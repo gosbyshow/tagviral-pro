@@ -1,15 +1,15 @@
 {
   "meta": {
-    "version": "2026.11.16-c2",
-    "lastUpdate": "2026-11-16",
-    "cycle": 2,
+    "version": "2026.12.02-c3",
+    "lastUpdate": "2026-12-02",
+    "cycle": 3,
     "autoSeasonal": true,
-    "githubRun": "1",
-    "nextUpdate": "2026-12-01",
+    "githubRun": "2",
+    "nextUpdate": "2026-12-17",
     "stats": {
       "categories": 15,
       "tags": 204,
-      "seasonalTags": 0,
+      "seasonalTags": 10,
       "trends": 12,
       "formulas": 15,
       "tips": 10
@@ -864,10 +864,62 @@
     ]
   },
   "seasonal": {
-    "generatedAt": "2026-11-16",
-    "active": [],
-    "label": "Aucun événement saisonnier en cours",
-    "tags": []
+    "generatedAt": "2026-12-02",
+    "active": [
+      {
+        "id": "blackfriday",
+        "label": "Black Friday",
+        "emoji": "🛍️"
+      },
+      {
+        "id": "christmas",
+        "label": "Noël",
+        "emoji": "🎄"
+      }
+    ],
+    "label": "🛍️ Black Friday · 🎄 Noël",
+    "tags": [
+      [
+        "#BlackFriday2026",
+        93
+      ],
+      [
+        "#BlackFriday",
+        91
+      ],
+      [
+        "#BonnesAffaires",
+        86
+      ],
+      [
+        "#Deals",
+        88
+      ],
+      [
+        "#Noel2026",
+        94
+      ],
+      [
+        "#ChristmasShorts",
+        93
+      ],
+      [
+        "#ChristmasVibes",
+        91
+      ],
+      [
+        "#Noel",
+        90
+      ],
+      [
+        "#CadeauxNoel",
+        86
+      ],
+      [
+        "#IdeesCadeaux",
+        88
+      ]
+    ]
   },
   "trends": [
     {
